@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:pick_head_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_iron", "amount": 288 }],
+  "output": { "id": "reconstructiontools:pick_head", "components": { "reconstructiontools:material": "iron" } }
+}

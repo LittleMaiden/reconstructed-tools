@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:repair_kit_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_copper", "amount": 288 }],
+  "output": { "id": "reconstructiontools:repair_kit", "components": { "reconstructiontools:material": "copper" } }
+}

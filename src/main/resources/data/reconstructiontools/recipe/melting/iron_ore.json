@@ -1,0 +1,9 @@
+{
+  "type": "reconstructiontools:melting",
+  "input": "#c:ores/iron",
+  "heat_required": 1000,
+  "heat_fluid_required": 50,
+  "output": "reconstructiontools:molten_iron",
+  "amount": 144,
+  "ore_multiplier": true
+}

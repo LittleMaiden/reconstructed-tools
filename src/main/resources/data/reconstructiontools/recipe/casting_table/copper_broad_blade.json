@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:broad_blade_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_copper", "amount": 1152 }],
+  "output": { "id": "reconstructiontools:broad_blade", "components": { "reconstructiontools:material": "copper" } }
+}

@@ -1,0 +1,9 @@
+{
+  "type": "reconstructiontools:melting",
+  "input": "#c:nuggets/gold",
+  "heat_required": 1000,
+  "heat_fluid_required": 2,
+  "output": "reconstructiontools:molten_gold",
+  "amount": 16,
+  "ore_multiplier": false
+}

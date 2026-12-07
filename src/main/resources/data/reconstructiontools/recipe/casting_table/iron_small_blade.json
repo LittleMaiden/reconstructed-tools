@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:small_blade_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_iron", "amount": 288 }],
+  "output": { "id": "reconstructiontools:small_blade", "components": { "reconstructiontools:material": "iron" } }
+}

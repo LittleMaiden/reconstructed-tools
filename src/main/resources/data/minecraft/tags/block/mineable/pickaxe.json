@@ -1,0 +1,11 @@
+{
+  "values": [
+    "reconstructiontools:smeltery_bricks",
+    "reconstructiontools:smeltery_controller",
+    "reconstructiontools:smeltery_tank",
+    "reconstructiontools:smeltery_drain",
+    "reconstructiontools:smeltery_faucet",
+    "reconstructiontools:casting_table",
+    "reconstructiontools:casting_basin"
+  ]
+}

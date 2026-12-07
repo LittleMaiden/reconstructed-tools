@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BFB",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "reconstructiontools:smeltery_bricks" },
+    "F": { "item": "minecraft:furnace" }
+  },
+  "result": {
+    "id": "reconstructiontools:smeltery_controller",
+    "count": 1
+  }
+}

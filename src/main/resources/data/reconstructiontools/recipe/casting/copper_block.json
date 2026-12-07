@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting",
+  "cast": "basin",
+  "fluid": "reconstructiontools:molten_copper",
+  "amount": 1296,
+  "result": "minecraft:copper_block"
+}

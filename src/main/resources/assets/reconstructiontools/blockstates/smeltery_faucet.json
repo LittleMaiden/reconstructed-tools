@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "reconstructiontools:block/smeltery_faucet" },
+    "facing=east": { "model": "reconstructiontools:block/smeltery_faucet", "y": 90 },
+    "facing=south": { "model": "reconstructiontools:block/smeltery_faucet", "y": 180 },
+    "facing=west": { "model": "reconstructiontools:block/smeltery_faucet", "y": 270 }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:hammer_head_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_copper", "amount": 1152 }],
+  "output": { "id": "reconstructiontools:hammer_head", "components": { "reconstructiontools:material": "copper" } }
+}

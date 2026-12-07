@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B B",
+    " B "
+  ],
+  "key": {
+    "B": { "item": "reconstructiontools:smeltery_bricks" }
+  },
+  "result": {
+    "id": "reconstructiontools:smeltery_faucet",
+    "count": 1
+  }
+}

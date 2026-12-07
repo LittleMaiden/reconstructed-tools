@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:hammer_head",
+  "consum": true,
+  "input": [{ "fluid": "reconstructiontools:molten_gold", "amount": 144 }],
+  "output": "reconstructiontools:hammer_head_cast"
+}

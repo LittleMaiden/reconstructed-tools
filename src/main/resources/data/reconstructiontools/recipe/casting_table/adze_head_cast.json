@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:adze_head",
+  "consum": true,
+  "input": [{ "fluid": "reconstructiontools:molten_gold", "amount": 144 }],
+  "output": "reconstructiontools:adze_head_cast"
+}

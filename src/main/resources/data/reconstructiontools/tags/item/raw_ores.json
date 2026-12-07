@@ -1,0 +1,16 @@
+{
+  "values": [
+    { "id": "#c:raw_materials", "required": false },
+    { "id": "#c:storage_blocks/raw_iron", "required": false },
+    { "id": "#c:storage_blocks/raw_gold", "required": false },
+    { "id": "#c:storage_blocks/raw_copper", "required": false },
+    { "id": "#c:storage_blocks/raw_tin", "required": false },
+    { "id": "#c:storage_blocks/raw_lead", "required": false },
+    { "id": "#c:storage_blocks/raw_silver", "required": false },
+    { "id": "#c:storage_blocks/raw_nickel", "required": false },
+    { "id": "#c:storage_blocks/raw_zinc", "required": false },
+    { "id": "#c:storage_blocks/raw_aluminum", "required": false },
+    { "id": "#c:storage_blocks/raw_uranium", "required": false },
+    { "id": "#c:storage_blocks/raw_osmium", "required": false }
+  ]
+}

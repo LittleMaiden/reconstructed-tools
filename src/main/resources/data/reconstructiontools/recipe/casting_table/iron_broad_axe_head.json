@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:broad_axe_head_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_iron", "amount": 1152 }],
+  "output": { "id": "reconstructiontools:broad_axe_head", "components": { "reconstructiontools:material": "iron" } }
+}

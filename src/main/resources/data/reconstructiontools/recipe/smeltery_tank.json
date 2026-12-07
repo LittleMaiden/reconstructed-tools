@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "BBB",
+    "BGB",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "reconstructiontools:smeltery_bricks" },
+    "G": { "item": "minecraft:glass" }
+  },
+  "result": {
+    "id": "reconstructiontools:smeltery_tank",
+    "count": 1
+  }
+}

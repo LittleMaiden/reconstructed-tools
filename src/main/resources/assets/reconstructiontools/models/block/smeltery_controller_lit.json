@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "reconstructiontools:block/smeltery_controller_front_lit",
+    "side": "reconstructiontools:block/smeltery_bricks",
+    "top": "reconstructiontools:block/smeltery_bricks"
+  }
+}

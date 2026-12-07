@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:repair_kit",
+  "consum": true,
+  "input": [{ "fluid": "reconstructiontools:molten_gold", "amount": 144 }],
+  "output": "reconstructiontools:repair_kit_cast"
+}

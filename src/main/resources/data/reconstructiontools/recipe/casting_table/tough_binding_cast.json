@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:tough_binding",
+  "consum": true,
+  "input": [{ "fluid": "reconstructiontools:molten_gold", "amount": 144 }],
+  "output": "reconstructiontools:tough_binding_cast"
+}

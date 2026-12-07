@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:broad_blade",
+  "consum": true,
+  "input": [{ "fluid": "reconstructiontools:molten_gold", "amount": 144 }],
+  "output": "reconstructiontools:broad_blade_cast"
+}

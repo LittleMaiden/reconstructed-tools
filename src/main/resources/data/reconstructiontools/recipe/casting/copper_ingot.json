@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting",
+  "cast": "table",
+  "fluid": "reconstructiontools:molten_copper",
+  "amount": 144,
+  "result": "minecraft:copper_ingot"
+}

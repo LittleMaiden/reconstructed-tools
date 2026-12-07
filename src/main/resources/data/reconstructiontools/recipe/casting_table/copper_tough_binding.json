@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:tough_binding_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_copper", "amount": 432 }],
+  "output": { "id": "reconstructiontools:tough_binding", "components": { "reconstructiontools:material": "copper" } }
+}

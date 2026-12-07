@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "reconstructiontools:block/smeltery_drain" },
+    "facing=east": { "model": "reconstructiontools:block/smeltery_drain" },
+    "facing=south": { "model": "reconstructiontools:block/smeltery_drain" },
+    "facing=west": { "model": "reconstructiontools:block/smeltery_drain" }
+  }
+}

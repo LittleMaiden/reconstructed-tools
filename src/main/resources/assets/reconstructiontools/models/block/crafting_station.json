@@ -1,0 +1,4 @@
+{
+  "parent": "reconstructiontools:block/table",
+  "textures": { "top": "minecraft:block/crafting_table_top", "side": "minecraft:block/oak_planks", "leg": "minecraft:block/oak_log" }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "B B",
+    "B B",
+    "BBB"
+  ],
+  "key": {
+    "B": { "item": "reconstructiontools:smeltery_bricks" }
+  },
+  "result": {
+    "id": "reconstructiontools:casting_basin",
+    "count": 1
+  }
+}

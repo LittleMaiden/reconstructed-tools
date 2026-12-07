@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "reconstructiontools:block/smeltery_drain_front",
+    "north": "reconstructiontools:block/smeltery_drain_front",
+    "east": "reconstructiontools:block/smeltery_drain_front",
+    "south": "reconstructiontools:block/smeltery_drain_front",
+    "west": "reconstructiontools:block/smeltery_drain_front",
+    "up": "reconstructiontools:block/smeltery_bricks",
+    "down": "reconstructiontools:block/smeltery_bricks"
+  }
+}

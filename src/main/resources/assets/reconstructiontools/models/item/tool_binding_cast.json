@@ -1,0 +1,4 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "reconstructiontools:item/cast/tool_binding" }
+}

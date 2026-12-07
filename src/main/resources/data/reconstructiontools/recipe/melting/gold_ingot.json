@@ -1,0 +1,9 @@
+{
+  "type": "reconstructiontools:melting",
+  "input": "#c:ingots/gold",
+  "heat_required": 1000,
+  "heat_fluid_required": 10,
+  "output": "reconstructiontools:molten_gold",
+  "amount": 144,
+  "ore_multiplier": false
+}

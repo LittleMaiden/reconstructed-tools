@@ -1,0 +1,9 @@
+{
+  "type": "reconstructiontools:melting",
+  "input": "#c:storage_blocks/raw_copper",
+  "heat_required": 1000,
+  "heat_fluid_required": 200,
+  "output": "reconstructiontools:molten_copper",
+  "amount": 1296,
+  "ore_multiplier": true
+}

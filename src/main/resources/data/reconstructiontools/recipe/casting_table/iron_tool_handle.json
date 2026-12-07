@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:tool_handle_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_iron", "amount": 144 }],
+  "output": { "id": "reconstructiontools:tool_handle", "components": { "reconstructiontools:material": "iron" } }
+}

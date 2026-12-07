@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "pattern": [
+    "XY",
+    "YX"
+  ],
+  "key": {
+    "X": { "item": "minecraft:bricks" },
+    "Y": { "item": "minecraft:blackstone" }
+  },
+  "result": {
+    "id": "reconstructiontools:smeltery_bricks",
+    "count": 4
+  }
+}

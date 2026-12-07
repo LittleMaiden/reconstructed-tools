@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:large_plate_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_copper", "amount": 576 }],
+  "output": { "id": "reconstructiontools:large_plate", "components": { "reconstructiontools:material": "copper" } }
+}

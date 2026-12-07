@@ -1,0 +1,7 @@
+{
+  "type": "reconstructiontools:casting",
+  "cast": "table",
+  "fluid": "reconstructiontools:molten_iron",
+  "amount": 144,
+  "result": "minecraft:iron_ingot"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "reconstructiontools:casting_table",
+  "cast": "reconstructiontools:adze_head_cast",
+  "input": [{ "fluid": "reconstructiontools:molten_copper", "amount": 288 }],
+  "output": { "id": "reconstructiontools:adze_head", "components": { "reconstructiontools:material": "copper" } }
+}

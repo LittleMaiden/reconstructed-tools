@@ -1,0 +1,12 @@
+{
+  "variants": {
+    "facing=north,lit=false": { "model": "reconstructiontools:block/smeltery_controller" },
+    "facing=east,lit=false": { "model": "reconstructiontools:block/smeltery_controller", "y": 90 },
+    "facing=south,lit=false": { "model": "reconstructiontools:block/smeltery_controller", "y": 180 },
+    "facing=west,lit=false": { "model": "reconstructiontools:block/smeltery_controller", "y": 270 },
+    "facing=north,lit=true": { "model": "reconstructiontools:block/smeltery_controller_lit" },
+    "facing=east,lit=true": { "model": "reconstructiontools:block/smeltery_controller_lit", "y": 90 },
+    "facing=south,lit=true": { "model": "reconstructiontools:block/smeltery_controller_lit", "y": 180 },
+    "facing=west,lit=true": { "model": "reconstructiontools:block/smeltery_controller_lit", "y": 270 }
+  }
+}

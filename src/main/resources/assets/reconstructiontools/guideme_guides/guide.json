@@ -1,0 +1,7 @@
+{
+  "default_language": "en_us",
+  "item_settings": {
+    "display_name": { "translate": "item.reconstructiontools.guide" },
+    "tooltip_lines": [ { "text": "Smeltery, casting, tool parts and tools", "color": "gray" } ]
+  }
+}

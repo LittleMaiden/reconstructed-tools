@@ -1,0 +1,4 @@
+{
+  "parent": "reconstructiontools:block/table",
+  "textures": { "top": "minecraft:block/smithing_table_top", "side": "minecraft:block/dark_oak_planks", "leg": "minecraft:block/dark_oak_log" }
+}

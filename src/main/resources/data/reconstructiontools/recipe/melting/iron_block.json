@@ -1,0 +1,9 @@
+{
+  "type": "reconstructiontools:melting",
+  "input": "#c:storage_blocks/iron",
+  "heat_required": 1000,
+  "heat_fluid_required": 90,
+  "output": "reconstructiontools:molten_iron",
+  "amount": 1296,
+  "ore_multiplier": false
+}
